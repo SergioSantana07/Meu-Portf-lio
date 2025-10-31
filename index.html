@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--GOOGLE FONTE-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!--FIM GOOGLE FONTE-->
+    <!--BOOTSTRAP ICONS-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://kit.fontawesome.com/d29a4bc883.js" crossorigin="anonymous"></script>
+    <!--FIM BOOTSTRAP ICONS-->
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+    <title>Grupo Serrana</title>
+    <link rel="icon" href="images/Logo PNG.png" type="image/x-icon"
+    > 
+</head>
+
+<body>
+
+    <header>
+        <div class="interface">
+            <div class="logo">
+                <a href="#">
+                    <img src="images/Logo PNG.png" alt="Logo Grupo Serrana">
+                </a>
+            </div><!--logo-->
+
+            <nav class="menu-desktop">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#especialidades">Especialidades</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#portfolio">Projetos</a></li>
+                </ul>
+            </nav>
+
+            <div class="btn-contato">
+                <a href="https://wa.me/5561991999887" target="_blank">
+                    <button>Contato</button>
+                </a>
+            </div><!--btn-contato-->
+
+            <div class="btn-abrir-menu" id="btn-menu">
+                <i class="bi bi-list"></i>
+            </div><!--btn-abrir-menu-->
+
+            <div class="menu-mobile" id="menu-mobile">
+                <div class="btn-fechar">
+                    <i class="bi bi-x-lg"></i>
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#especialidades">Especialidades</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#portfolio">Projetos</a></li>
+                        <li><a href="#form">Contato</a></li>
+                    </ul>
+                </nav>
+
+            </div><!--menu-mobile-->
+
+            <div class="overlay-menu" id="overlay-menu"></div>
+
+        </div><!--interface-->
+    </header>
+
+    <main>
+        <section id="inicio" class="topo-do-site">
+            <div class="interface">
+                <div class="flex">
+                    <div class="txt-topo-site">
+                        <h1>ELEVANDO A QUALIDADE E A INOVAÇÃO AO PRÓXIMO NÍVEL<span>.</span></h1>
+                        <p>Com uma combinação única de desenvolvimento full stack e engenharia de qualidade, crio
+                            soluções que unem tecnologia, performance e confiabilidade. Utilizando Python, JavaScript,
+                            Django, React, Postman e Cypress, transformo ideias em sistemas eficientes, automatizados e prontos
+                            para escalar.Cada projeto é uma oportunidade de entregar excelência, inovação e resultados
+                            reais.</p>
+
+                        <div class="btn-contato">
+                            <a href="https://wa.me/5561991999887" target="_blank">
+                                <button>Entre em Contato</button>
+                            </a>
+                        </div><!--btn-contato-->
+                    </div><!--txt-topo-site-->
+
+                    <div class="img-topo-site">
+                        <img src="images/foto teste.png" alt="foto teste">
+                    </div><!--img-topo-site-->
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--topo-do-site-->
+
+        <section id="especialidades" class="especialidades">
+            <div class="interface">
+                <h2 class="titulo">MINHAS <span>ESPECIALIDADES.</span></h2>
+                <div class="flex">
+                    <div class="especialidades-box">
+                        <i class="bi bi-laptop"></i>
+                        <h3>Websites</h3>
+                        <p>Crio sites modernos, rápidos e responsivos, desenvolvidos para destacar sua marca e
+                            transmitir credibilidade. Cada detalhe é planejado para oferecer uma navegação intuitiva,
+                            visual atraente e ótima performance. Meu foco é transformar sua presença online em uma
+                            ferramenta eficaz para atrair clientes e fortalecer sua identidade digital.</p>
+                    </div><!--especialidades-box-->
+                    <div class="especialidades-box">
+                        <i class="bi bi-check2-circle"></i>
+                        <h3>Testes e Garantia de Qualidade</h3>
+                        <p>Realizo testes funcionais, automatizados e manuais para garantir a qualidade e o desempenho
+                            de aplicações web. Analiso cada etapa do desenvolvimento, identificando falhas e assegurando
+                            a entrega de sistemas estáveis, seguros e eficientes. Meu foco é garantir que cada produto
+                            final atenda aos mais altos padrões de qualidade.</p>
+                    </div><!--especialidades-box-->
+                    <div class="especialidades-box">
+                        <i class="bi bi-window-stack"></i>
+                        <h3>Sistemas Web e Integrações</h3>
+                        <p>Desenvolvo sistemas web personalizados, criados para otimizar processos e facilitar a gestão
+                            de dados. Trabalho com tecnologias modernas, seguras e escaláveis, garantindo desempenho e
+                            confiabilidade. Além disso, realizo integrações entre plataformas e APIs, conectando
+                            diferentes sistemas para tornar o fluxo de informações mais ágil e eficiente.</p>
+                    </div><!--especialidades-box-->
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--Especialidades-->
+
+        <section id="sobre" class="sobre">
+            <div class="interface">
+                <div class="flex">
+
+                    <div class="tech-stack-wrapper"><!-- Seção Tech Stack -->
+                        <div class="floating-grid">
+                            <div class="tech-card">
+                                <i class="fa-brands fa-python"></i>
+                                <span class="tech-name">Python</span>
+                            </div>
+                            <div class="tech-card">
+                                <i class="fa-brands fa-square-js"></i>
+                                <span class="tech-name">JavaScript</span>
+                            </div>
+                            <div class="tech-card">
+                                <i class="fa-solid fa-server"></i>
+                                <span class="tech-name">Django</span>
+                            </div>
+                            <div class="tech-card">
+                                <i class="fa-brands fa-react"></i>
+                                <span class="tech-name">React</span>
+                            </div>
+                            <div class="tech-card">
+                                <i class="fa-solid fa-bug-slash"></i>
+                                <span class="tech-name">Cypress</span>
+                            </div>
+                            <div class="tech-card">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span class="tech-name">Postman</span>
+                            </div>
+                        </div>
+                    </div><!-- Seção Tech Stack -->
+
+                    <div class="txt-sobre">
+                        <h2>MUITO PRAZER, <span>SOU SERGIO SANTANA.</span></h2>
+                        <P>Olá! Sou um entusiasta de QA Engineer apaixonado por tecnologia, especializado em Cypress,
+                            Postman, Web Automation e metodologias ágeis como Scrum/Kanban. Minha missão é
+                            garantir a excelência e máxima qualidade na entrega de software. Estou sempre em busca de
+                            aprendizado e crescimento para enfrentar novos desafios.</P>
+                        <P>Também atuo como Desenvolvedor Full Stack, criando soluções completas com Python e
+                            JavaScript. Utilizo frameworks como Django e React para desenvolver aplicações modernas,
+                            seguras e escaláveis, além de trabalhar com integrações de APIs e automações. Busco unir
+                            tecnologia e criatividade para entregar projetos eficientes, inovadores e de alto impacto.
+                        </P>
+                        <div class="btn-social">
+                            <a href="https://www.instagram.com/sergio.santana_?igsh=MTV4YjU5bTFqamEwaw=="
+                                target="_blank"><button><i class="bi bi-instagram"></i></button></a>
+                            <a href="https://wa.me/5561991999887" target="_blank"><button><i
+                                        class="bi bi-whatsapp"></i></button></a>
+                            <a href="https://www.linkedin.com/in/sergio-santana-7980a3307?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                                target="_blank"><button><i class="bi bi-linkedin"></i></button></a>
+                        </div><!--btn-social-->
+                    </div><!--txt-sobre-->
+
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--sobre-->
+
+        <section id="portfolio" class="portfolio">
+            <div class="interface">
+                <h2 class="titulo">MEU <span>PORTFÓLIO.</span></h2>
+                <div class="flex">
+                    <div class="img-port" style="background-image: url(images/imagem.jpg);">
+                        <div class="overlay">STOCK360</div>
+                    </div>
+                    <div class="img-port" style="background-image: url(images/imagem.jpg);">
+                        <div class="overlay">EM BREVE</div>
+                    </div>
+                    <div class="img-port" style="background-image: url(images/imagem.jpg);">
+                        <div class="overlay">EM BREVE</div>
+                    </div>
+                </div>
+            </div><!--interface-->
+        </section><!--portfolio-->
+
+        <section id="form" class="formulario">
+            <div class="interface">
+                <h2 class="titulo">FALA <span>COMIGO.</span></h2>
+
+                <form method="" action="">
+                    <input type="text" name="nome" id="nome" placeholder="Seu nome:" required autocomplete="off">
+                    <input type="text" name="email" id="email" placeholder="Seu e-mail:" required autocomplete="off">
+                    <input type="text" name="telefone" id="telefone" placeholder="Seu celular:">
+                    <textarea name="texto" id="texto" placeholder="Sua mensagem:" required
+                        autocomplete="off"></textarea>
+                    <div class="btn-enviar"><input type="submit" value="ENVIAR"></div>
+                </form>
+
+            </div><!--interface-->
+        </section><!--formulario-->
+
+    </main>
+
+    <footer>
+        <div class="interface">
+            <div class="line-footer">
+                <div class="flex">
+                    <div class="logo-footer">
+                        <img src="images/Logo PNG.png" alt="logo footer">
+                    </div><!--logo-footer-->
+                    <div class="btn-social">
+                        <a href="https://www.instagram.com/sergio.santana_?igsh=MTV4YjU5bTFqamEwaw=="
+                            target="_blank"><button><i class="bi bi-instagram"></i></button></a>
+                        <a href="https://wa.me/5561991999887" target="_blank"><button><i
+                                    class="bi bi-whatsapp"></i></button></a>
+                        <a href="https://www.linkedin.com/in/sergio-santana-7980a3307?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                            target="_blank"><button><i class="bi bi-linkedin"></i></button></a>
+                    </div><!--btn-social-->
+                </div><!--flex-->
+            </div><!--line-footer-->
+
+            <div class="line-footer borda">
+                <p><i class="bi bi-envelope-fill"></i> <a
+                        href="mailto:sergiossantanafilho@gmail.com.br">sergiossantanafilho@gmail.com.br</a></p>
+            </div><!--line-footer-->
+
+        </div><!--interface-->
+    </footer>
+
+</body>
+</html>
